@@ -1,0 +1,8 @@
+{
+  "name": "EcoMinerv1",
+  "description": "پلتفرم جامع استخراج هیبریدی CPU/WebGPU، شکارچی مستقل تراکنش‌ها بدون استخر و کیف پول امن HD با هسته استاندارد.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
